@@ -82,21 +82,31 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Delberg Attorneys | Attorneys, Notaries, Conveyancers" },
+      { title: "Wealth Journey Solutions | Independent Financial Planning" },
       {
         name: "description",
         content:
-          "Delberg Attorneys is a niche law firm headquartered in Menlyn, Pretoria, with 19 attorneys and 7 conveyancers across ten practice areas.",
+          "Independent Financial Planning | Estate Planning, Critical Illness, Business Risk, Employee Benefits, Life Insurance. Protecting what you've built since 2019.",
       },
-      { name: "author", content: "Delberg Attorneys" },
-      { property: "og:title", content: "Delberg Attorneys" },
+      { name: "author", content: "Wealth Journey Solutions" },
+      { property: "og:title", content: "Wealth Journey Solutions | Independent Financial Planning" },
       {
         property: "og:description",
         content:
-          "A prominent law firm with an extensive range of practice areas and a national footprint with strategic alliances.",
+          "Independent Financial Planning | Estate Planning, Critical Illness, Business Risk, Employee Benefits, Life Insurance. Protecting what you've built since 2019.",
       },
       { property: "og:type", content: "website" },
+      { property: "og:image", content: "/og-image.jpg" },
+      { property: "og:image:width", content: "1200" },
+      { property: "og:image:height", content: "630" },
+      { property: "og:image:alt", content: "Wealth Journey Solutions - Financial Planning" },
       { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:image", content: "/og-image.jpg" },
+      { name: "twitter:title", content: "Wealth Journey Solutions | Independent Financial Planning" },
+      {
+        name: "twitter:description",
+        content: "Independent Financial Planning | Estate Planning, Critical Illness, Business Risk, Employee Benefits, Life Insurance.",
+      },
     ],
     links: [
       { rel: "stylesheet", href: appCss },
