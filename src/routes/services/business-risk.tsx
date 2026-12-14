@@ -625,6 +625,19 @@ function BusinessRiskPage() {
           <div className="mb-10 text-center">
             <h2 className="text-3xl font-bold text-ink md:text-4xl">Estate Duty Implications for Business Owners</h2>
             <p className="mt-4 text-lg text-ink/70">Understanding how business interests affect your estate</p>
+            
+            {/* Link to detailed manual */}
+            <div className="mt-6">
+              <Link
+                to="/services/business-insurance-manual"
+                className="inline-flex items-center gap-2 rounded-lg border-2 border-brass bg-brass/10 px-6 py-3 text-sm font-semibold text-ink transition-all hover:bg-brass/20 hover:scale-105"
+              >
+                <Shield className="h-5 w-5" />
+                View Comprehensive Business Insurance Manual
+                <ArrowLeft className="h-4 w-4 rotate-180" />
+              </Link>
+              <p className="mt-2 text-xs text-ink/60">Detailed comparison of 6 business insurance types with estate duty calculations</p>
+            </div>
           </div>
 
           <div className="mb-12 rounded-lg border-2 border-red-200 bg-red-50 p-8">
