@@ -41,20 +41,21 @@ export function SiteHeader() {
       </div>
 
       <div className="mx-auto flex max-w-7xl items-center justify-between gap-6 px-6 py-4">
-        <Link to="/" className="flex shrink-0 items-center gap-3" aria-label="Wealth Journey Solutions home">
-          <div className="bg-white rounded-full p-1.5 shadow-xl">
+        <Link to="/" className="flex shrink-0 items-center gap-2 md:gap-3" aria-label="Wealth Journey Solutions home">
+          <div className="bg-white rounded-full p-1 md:p-1.5 shadow-xl">
             <img 
               src="/wjs-logo.png" 
               alt="WJS Logo" 
-              className="h-14 w-14 object-contain"
+              className="h-10 w-10 md:h-14 md:w-14 object-contain"
             />
           </div>
           <div className="text-paper">
-            <div className="text-2xl font-bold tracking-tight">
+            <div className="text-base md:text-2xl font-bold tracking-tight leading-tight">
               <span className="text-paper">WEALTH JOURNEY</span>
-              <span className="text-paper/60 font-light"> SOLUTIONS</span>
+              <span className="text-paper/60 font-light hidden sm:inline"> SOLUTIONS</span>
+              <span className="text-paper/60 font-light sm:hidden"> SOL.</span>
             </div>
-            <div className="text-[0.6rem] tracking-widest uppercase text-brass-light">
+            <div className="text-[0.5rem] md:text-[0.6rem] tracking-widest uppercase text-brass-light">
               Your Journey, Your Business
             </div>
           </div>

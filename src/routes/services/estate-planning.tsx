@@ -196,7 +196,7 @@ function EstatePlanningPage() {
   return (
     <>
       {/* Hero Section */}
-      <section className="relative isolate overflow-hidden bg-gradient-to-br from-ink via-charcoal to-ink py-24 text-paper md:py-32">
+      <section className="relative isolate overflow-hidden bg-gradient-to-br from-ink via-charcoal to-ink py-16 sm:py-20 md:py-24 lg:py-32 text-paper">
         <div className="absolute inset-0 -z-10">
           <img 
             src="/img/hero-estate-planning.jpg" 
@@ -207,24 +207,24 @@ function EstatePlanningPage() {
           <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_50%,rgba(197,167,96,0.08),transparent_70%)]"></div>
         </div>
         
-        <div className="mx-auto max-w-6xl px-6">
+        <div className="mx-auto max-w-6xl px-4 sm:px-6">
           <Link to="/services" className="eyebrow inline-flex items-center gap-2 text-brass-light hover:text-brass transition-colors">
             <ArrowLeft className="h-3.5 w-3.5" />
             All Services
           </Link>
           <h1 
-            className={`mt-5 max-w-4xl text-5xl font-bold leading-tight transition-all duration-1000 md:text-6xl lg:text-7xl ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4'}`}
+            className={`mt-4 sm:mt-5 max-w-4xl text-3xl sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-bold leading-tight transition-all duration-1000 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4'}`}
           >
             Preserving what you've built
           </h1>
-          <p className="mt-6 max-w-2xl text-xl text-paper/90">
+          <p className="mt-4 sm:mt-6 max-w-2xl text-base sm:text-lg md:text-xl text-paper/90">
             A conversation about estate planning and protecting your family's wealth
           </p>
         </div>
       </section>
 
       {/* Introduction */}
-      <section className="relative border-b border-line py-16 overflow-hidden">
+      <section className="relative border-b border-line py-12 sm:py-16 overflow-hidden">
         <div className="absolute inset-0">
           <img 
             src="/img/intro-section-bg.jpg" 
@@ -234,12 +234,12 @@ function EstatePlanningPage() {
           <div className="absolute inset-0 bg-gradient-to-r from-paper/95 via-paper/90 to-paper/95"></div>
         </div>
         
-        <div className="relative mx-auto max-w-4xl px-6 text-center scroll-animate slide-up slow">
-          <p className="text-xl leading-relaxed text-ink/80 md:text-2xl font-medium">
+        <div className="relative mx-auto max-w-4xl px-4 sm:px-6 text-center scroll-animate slide-up slow">
+          <p className="text-base sm:text-lg md:text-xl lg:text-2xl leading-relaxed text-ink/80 font-medium">
             Estate planning is more than just writing a will. It's about ensuring your financial plan works properly 
             when you're no longer there to manage it.
           </p>
-          <p className="mt-4 text-lg text-ink/60">
+          <p className="mt-3 sm:mt-4 text-sm sm:text-base md:text-lg text-ink/60">
             We help identify gaps in beneficiary nominations, liquidity planning, and estate structure.
           </p>
         </div>
@@ -247,20 +247,21 @@ function EstatePlanningPage() {
 
       {/* Five Stages Navigation */}
       <section className="sticky top-16 z-40 border-b border-line bg-paper shadow-sm">
-        <div className="mx-auto max-w-7xl overflow-x-auto px-6">
+        <div className="mx-auto max-w-7xl overflow-x-auto px-3 sm:px-4 md:px-6">
           <div className="flex gap-1 py-2">
             {stages.map((stage, index) => (
               <button
                 key={stage.id}
                 onClick={() => setActiveStage(index)}
-                className={`flex items-center gap-2 whitespace-nowrap rounded px-4 py-2 text-sm font-medium transition-all ${
+                className={`flex items-center gap-1.5 sm:gap-2 whitespace-nowrap rounded px-2 sm:px-3 md:px-4 py-1.5 sm:py-2 text-xs sm:text-sm font-medium transition-all ${
                   activeStage === index
                     ? 'bg-ink text-paper'
                     : 'text-ink/60 hover:bg-paper-2 hover:text-ink'
                 }`}
               >
-                <stage.icon className="h-4 w-4" />
-                Stage {stage.id}
+                <stage.icon className="h-3 w-3 sm:h-4 sm:w-4" />
+                <span className="hidden sm:inline">Stage {stage.id}</span>
+                <span className="sm:hidden">{stage.id}</span>
               </button>
             ))}
           </div>
@@ -268,7 +269,7 @@ function EstatePlanningPage() {
       </section>
 
       {/* Stage Content */}
-      <div className="mx-auto max-w-6xl px-6 py-16">
+      <div className="mx-auto max-w-6xl px-4 sm:px-6 py-12 sm:py-16">
         {stages.map((stage, index) => (
           <section
             key={stage.id}
