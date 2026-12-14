@@ -117,18 +117,28 @@ export const PRACTICE_AREAS: PracticeArea[] = [
     blurb: "Protect your business from the financial impact of losing key people, with tailored risk solutions for business owners and partners.",
     blocks: [
       { type: 'p', text: "Business risk insurance protects your company from the financial consequences of losing a key person—whether through death, disability, or critical illness. It ensures business continuity and protects the interests of partners, shareholders, and families." },
+      { type: 'p', text: "When a business owner dies, the business interest becomes part of their estate and attracts estate duty at 20% (on estates above R3.5 million). Without proper planning, this can force the sale of business interests or burden surviving partners." },
+      { type: 'label', text: "Estate duty implications for business owners:" },
+      { type: 'item', text: "Business value included in estate - triggers 20% estate duty on amounts above R3.5 million" },
+      { type: 'item', text: "Estate duty payable within one year - creates immediate liquidity pressure" },
+      { type: 'item', text: "Surviving partners may be unable to afford buyout without insurance" },
+      { type: 'item', text: "Deceased's family may be forced to sell business interest at distressed prices" },
+      { type: 'item', text: "Business operations disrupted during estate administration" },
+      { type: 'p', text: "Solution: Business assurance policies can be structured so proceeds pass outside the estate, avoiding estate duty and providing immediate liquidity for buyouts." },
       { type: 'label', text: "Business risk solutions include:" },
       { type: 'item', text: "Key person insurance" },
-      { type: 'item', text: "Buy and sell agreements" },
+      { type: 'item', text: "Buy and sell agreements (funded by life insurance)" },
       { type: 'item', text: "Partnership protection" },
       { type: 'item', text: "Shareholder protection" },
       { type: 'item', text: "Loan protection for business debt" },
       { type: 'item', text: "Business overhead expense cover" },
-      { type: 'item', text: "Succession planning" }
+      { type: 'item', text: "Succession planning" },
+      { type: 'item', text: "Estate duty mitigation strategies" }
     ],
     faqs: [
       { q: "What is key person insurance?", a: "Key person insurance provides a cash injection to your business if a key employee, director, or owner dies or becomes disabled. This money can be used to recruit and train a replacement, cover lost revenue, or stabilize operations during transition." },
-      { q: "Why do I need a buy and sell agreement?", a: "A buy and sell agreement, funded by insurance, ensures that if one partner dies or becomes disabled, the remaining partners can buy out their share without liquidating the business or taking on debt. It prevents family members of a deceased partner from becoming unwilling business partners." }
+      { q: "Why do I need a buy and sell agreement?", a: "A buy and sell agreement, funded by insurance, ensures that if one partner dies or becomes disabled, the remaining partners can buy out their share without liquidating the business or taking on debt. It prevents family members of a deceased partner from becoming unwilling business partners." },
+      { q: "How does business assurance affect estate duty?", a: "If structured correctly, business assurance proceeds can pass directly to surviving partners without forming part of the deceased's estate. This avoids the 20% estate duty and provides immediate liquidity for the buyout, protecting both the business and the deceased's family." }
     ],
     people: [
       { name: "Donald Dama", email: "donald@wealthjourney.co.za" }

@@ -619,6 +619,148 @@ function BusinessRiskPage() {
         ))}
       </div>
 
+      {/* Estate Duty Implications for Business Owners */}
+      <section className="border-y border-line bg-paper-2 py-16">
+        <div className="mx-auto max-w-6xl px-6">
+          <div className="mb-10 text-center">
+            <h2 className="text-3xl font-bold text-ink md:text-4xl">Estate Duty Implications for Business Owners</h2>
+            <p className="mt-4 text-lg text-ink/70">Understanding how business interests affect your estate</p>
+          </div>
+
+          <div className="mb-12 rounded-lg border-2 border-red-200 bg-red-50 p-8">
+            <h3 className="mb-4 text-xl font-bold text-ink">The Problem</h3>
+            <p className="mb-4 leading-relaxed text-ink/80">
+              When a business owner dies, the value of their business interest becomes part of their estate and attracts <strong>estate duty at 20%</strong> (on estates above R3.5 million). This creates an immediate liquidity crisis:
+            </p>
+            <ul className="space-y-2 text-ink/80">
+              <li className="flex items-start gap-2">
+                <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-red-600" />
+                <span>Estate duty must be paid within <strong>one year</strong> of death</span>
+              </li>
+              <li className="flex items-start gap-2">
+                <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-red-600" />
+                <span>SARS is first in line before heirs can inherit</span>
+              </li>
+              <li className="flex items-start gap-2">
+                <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-red-600" />
+                <span>Surviving partners may be unable to afford the buyout without insurance</span>
+              </li>
+              <li className="flex items-start gap-2">
+                <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-red-600" />
+                <span>Deceased's family may be forced to sell business interest at distressed prices</span>
+              </li>
+              <li className="flex items-start gap-2">
+                <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-red-600" />
+                <span>Business operations disrupted during estate administration (which can take months)</span>
+              </li>
+            </ul>
+          </div>
+
+          <div className="mb-12">
+            <h3 className="mb-6 text-2xl font-bold text-ink">Example: R10 Million Business Interest</h3>
+            <div className="grid gap-6 md:grid-cols-2">
+              <div className="rounded-lg border border-line bg-card p-6">
+                <h4 className="mb-4 text-lg font-bold text-ink">Without Proper Planning</h4>
+                <div className="space-y-3 text-sm">
+                  <div className="flex justify-between border-b border-line pb-2">
+                    <span>Business value</span>
+                    <span className="font-semibold">R10,000,000</span>
+                  </div>
+                  <div className="flex justify-between border-b border-line pb-2">
+                    <span>Estate duty (20% above R3.5m)</span>
+                    <span className="font-semibold text-red-600">R1,300,000</span>
+                  </div>
+                  <div className="flex justify-between border-b border-line pb-2">
+                    <span>Executor's fees (3.5% + VAT)</span>
+                    <span className="font-semibold text-red-600">R402,500</span>
+                  </div>
+                  <div className="flex justify-between border-b border-line pb-2">
+                    <span>Capital Gains Tax (potential)</span>
+                    <span className="font-semibold text-red-600">R500,000+</span>
+                  </div>
+                  <div className="flex justify-between border-t-2 border-ink pt-2 font-bold">
+                    <span>Total costs</span>
+                    <span className="text-red-600">~R2,200,000</span>
+                  </div>
+                </div>
+                <p className="mt-4 text-xs text-ink/60">Family must find R2.2m in cash within 12 months, or sell the business interest at distressed prices.</p>
+              </div>
+
+              <div className="rounded-lg border-2 border-green-200 bg-green-50 p-6">
+                <h4 className="mb-4 text-lg font-bold text-ink">With Buy-and-Sell Agreement</h4>
+                <div className="space-y-3 text-sm">
+                  <div className="flex justify-between border-b border-line pb-2">
+                    <span>Insurance payout to surviving partner</span>
+                    <span className="font-semibold">R10,000,000</span>
+                  </div>
+                  <div className="flex justify-between border-b border-line pb-2">
+                    <span>Estate duty on insurance proceeds</span>
+                    <span className="font-semibold text-green-600">R0*</span>
+                  </div>
+                  <div className="flex justify-between border-b border-line pb-2">
+                    <span>Partner buys deceased's share</span>
+                    <span className="font-semibold">R10,000,000</span>
+                  </div>
+                  <div className="flex justify-between border-b border-line pb-2">
+                    <span>Estate duty on cash proceeds</span>
+                    <span className="font-semibold text-orange-600">R1,300,000</span>
+                  </div>
+                  <div className="flex justify-between border-t-2 border-ink pt-2 font-bold">
+                    <span>Family receives</span>
+                    <span className="text-green-600">R8,700,000</span>
+                  </div>
+                </div>
+                <p className="mt-4 text-xs text-ink/60">*When structured correctly under section 3(3)(a)(ii) of the Estate Duty Act</p>
+              </div>
+            </div>
+          </div>
+
+          <div className="rounded-lg border-2 border-brass/30 bg-brass/5 p-8">
+            <h3 className="mb-4 text-xl font-bold text-ink">The Solution: Properly Structured Business Assurance</h3>
+            <p className="mb-4 leading-relaxed text-ink/80">
+              A properly structured buy-and-sell agreement funded by life insurance ensures:
+            </p>
+            <div className="grid gap-4 md:grid-cols-2">
+              <div className="flex items-start gap-3">
+                <Shield className="mt-0.5 h-6 w-6 shrink-0 text-green-600" />
+                <div>
+                  <h4 className="mb-1 font-semibold text-ink">Insurance proceeds pass outside the estate</h4>
+                  <p className="text-sm text-ink/70">When correctly structured under section 3(3)(a)(ii), no estate duty on the insurance payout</p>
+                </div>
+              </div>
+              <div className="flex items-start gap-3">
+                <Shield className="mt-0.5 h-6 w-6 shrink-0 text-green-600" />
+                <div>
+                  <h4 className="mb-1 font-semibold text-ink">Immediate liquidity for buyout</h4>
+                  <p className="text-sm text-ink/70">Surviving partners can buy out the deceased's share immediately</p>
+                </div>
+              </div>
+              <div className="flex items-start gap-3">
+                <Shield className="mt-0.5 h-6 w-6 shrink-0 text-green-600" />
+                <div>
+                  <h4 className="mb-1 font-semibold text-ink">Fair value for the family</h4>
+                  <p className="text-sm text-ink/70">Pre-agreed valuation ensures family gets fair market value</p>
+                </div>
+              </div>
+              <div className="flex items-start gap-3">
+                <Shield className="mt-0.5 h-6 w-6 shrink-0 text-green-600" />
+                <div>
+                  <h4 className="mb-1 font-semibold text-ink">Business continuity</h4>
+                  <p className="text-sm text-ink/70">Operations continue without disruption or forced sale</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div className="mt-8 rounded-lg border border-line bg-card p-6">
+            <h3 className="mb-3 text-lg font-bold text-ink">Important Legal Note</h3>
+            <p className="text-sm leading-relaxed text-ink/75">
+              Estate duty exemption on buy-and-sell policies: Under <strong>section 3(3)(a)(ii) of the Estate Duty Act</strong>, proceeds of a properly structured buy-and-sell policy can be exempt from estate duty when certain conditions are met. The valuation should be reviewed every 2–3 years to ensure it remains accurate and legally compliant.
+            </p>
+          </div>
+        </div>
+      </section>
+
       {/* Next Steps */}
       <section className="relative border-t border-line bg-gradient-to-br from-ink via-charcoal to-ink py-16 text-paper overflow-hidden">
         <div className="absolute inset-0 -z-10">
