@@ -14,6 +14,7 @@ import { Route as AboutRouteImport } from './routes/about'
 import { Route as CareersRouteImport } from './routes/careers'
 import { Route as ContactRouteImport } from './routes/contact'
 import { Route as NewsRouteImport } from './routes/news'
+import { Route as TaxGuideRouteImport } from './routes/tax-guide'
 import { Route as ServicesIndexRouteImport } from './routes/services/index'
 import { Route as ServicesSlugRouteImport } from './routes/services/$slug'
 import { Route as ServicesBusinessAssuranceTaxManualRouteImport } from './routes/services/business-assurance-tax-manual'
@@ -48,6 +49,11 @@ const ContactRoute = ContactRouteImport.update({
 const NewsRoute = NewsRouteImport.update({
   id: '/news',
   path: '/news',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const TaxGuideRoute = TaxGuideRouteImport.update({
+  id: '/tax-guide',
+  path: '/tax-guide',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ServicesIndexRoute = ServicesIndexRouteImport.update({
@@ -111,6 +117,7 @@ export interface FileRoutesByFullPath {
   '/careers': typeof CareersRoute
   '/contact': typeof ContactRoute
   '/news': typeof NewsRoute
+  '/tax-guide': typeof TaxGuideRoute
   '/services/$slug': typeof ServicesSlugRoute
   '/services/business-assurance-tax-manual': typeof ServicesBusinessAssuranceTaxManualRoute
   '/services/business-insurance-manual': typeof ServicesBusinessInsuranceManualRoute
@@ -128,6 +135,7 @@ export interface FileRoutesByTo {
   '/careers': typeof CareersRoute
   '/contact': typeof ContactRoute
   '/news': typeof NewsRoute
+  '/tax-guide': typeof TaxGuideRoute
   '/services/$slug': typeof ServicesSlugRoute
   '/services/business-assurance-tax-manual': typeof ServicesBusinessAssuranceTaxManualRoute
   '/services/business-insurance-manual': typeof ServicesBusinessInsuranceManualRoute
@@ -146,6 +154,7 @@ export interface FileRoutesById {
   '/careers': typeof CareersRoute
   '/contact': typeof ContactRoute
   '/news': typeof NewsRoute
+  '/tax-guide': typeof TaxGuideRoute
   '/services/$slug': typeof ServicesSlugRoute
   '/services/business-assurance-tax-manual': typeof ServicesBusinessAssuranceTaxManualRoute
   '/services/business-insurance-manual': typeof ServicesBusinessInsuranceManualRoute
@@ -165,6 +174,7 @@ export interface FileRouteTypes {
     | '/careers'
     | '/contact'
     | '/news'
+    | '/tax-guide'
     | '/services/$slug'
     | '/services/business-assurance-tax-manual'
     | '/services/business-insurance-manual'
@@ -182,6 +192,7 @@ export interface FileRouteTypes {
     | '/careers'
     | '/contact'
     | '/news'
+    | '/tax-guide'
     | '/services/$slug'
     | '/services/business-assurance-tax-manual'
     | '/services/business-insurance-manual'
@@ -199,6 +210,7 @@ export interface FileRouteTypes {
     | '/careers'
     | '/contact'
     | '/news'
+    | '/tax-guide'
     | '/services/$slug'
     | '/services/business-assurance-tax-manual'
     | '/services/business-insurance-manual'
@@ -217,6 +229,7 @@ export interface RootRouteChildren {
   CareersRoute: typeof CareersRoute
   ContactRoute: typeof ContactRoute
   NewsRoute: typeof NewsRoute
+  TaxGuideRoute: typeof TaxGuideRoute
   ServicesSlugRoute: typeof ServicesSlugRoute
   ServicesBusinessAssuranceTaxManualRoute: typeof ServicesBusinessAssuranceTaxManualRoute
   ServicesBusinessInsuranceManualRoute: typeof ServicesBusinessInsuranceManualRoute
@@ -264,6 +277,13 @@ declare module '@tanstack/react-router' {
       path: '/news'
       fullPath: '/news'
       preLoaderRoute: typeof NewsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/tax-guide': {
+      id: '/tax-guide'
+      path: '/tax-guide'
+      fullPath: '/tax-guide'
+      preLoaderRoute: typeof TaxGuideRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/services/': {
@@ -345,6 +365,7 @@ const rootRouteChildren: RootRouteChildren = {
   CareersRoute: CareersRoute,
   ContactRoute: ContactRoute,
   NewsRoute: NewsRoute,
+  TaxGuideRoute: TaxGuideRoute,
   ServicesSlugRoute: ServicesSlugRoute,
   ServicesBusinessAssuranceTaxManualRoute:
     ServicesBusinessAssuranceTaxManualRoute,
