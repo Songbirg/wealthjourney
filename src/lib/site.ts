@@ -59,8 +59,13 @@ export const PRACTICE_AREAS: PracticeArea[] = [
     title: "Estate Planning",
     blurb: "Protect what you've built with comprehensive estate planning that ensures your wealth passes to your beneficiaries as intended.",
     blocks: [
-      { type: 'p', text: "Estate planning is more than just writing a will. It's about ensuring your financial plan works properly when you're no longer there to manage it. We help identify gaps in beneficiary nominations, liquidity planning, and estate structure." },
+      { type: 'p', text: "Estate planning is more than just writing a will. It's about ensuring your financial plan works properly when you're no longer there to manage it. We help identify both personal estate and business risks which may lead to, for example, business interests leaving loved ones destitute as death often triggers several costs at once." },
       { type: 'p', text: "Many estates face unnecessary delays and costs because of poor liquidity planning or outdated documentation. We help you avoid these pitfalls." },
+      { type: 'label', text: "Major death taxes and costs:" },
+      { type: 'item', text: "Estate Duty - 20% above R3.5 million" },
+      { type: 'item', text: "Capital Gains Tax - SARS treats death as a sale of all your assets" },
+      { type: 'item', text: "Donations Tax - Applies to transfers above annual exemptions" },
+      { type: 'item', text: "Executor's Fees - 3.5% + VAT" },
       { type: 'label', text: "Estate planning services include:" },
       { type: 'item', text: "Will drafting and updates" },
       { type: 'item', text: "Beneficiary nomination reviews" },
@@ -68,7 +73,8 @@ export const PRACTICE_AREAS: PracticeArea[] = [
       { type: 'item', text: "Trust structuring and administration" },
       { type: 'item', text: "Estate duty planning" },
       { type: 'item', text: "Living wills and healthcare directives" },
-      { type: 'item', text: "Executor appointment guidance" }
+      { type: 'item', text: "Executor appointment guidance" },
+      { type: 'p', text: "Important: All pension and retirement products do not go into the estate pot and therefore are not part of deemed assets which inflate an estate size." }
     ],
     faqs: [
       { q: "What happens if my estate lacks liquidity?", a: "When an estate lacks liquidity, families are often forced to sell off assets, contribute funds, or face long delays in inheritance payouts. Planning for liquidity ensures that taxes, debts, and administrative costs can be settled without unnecessary complications." },
@@ -128,7 +134,7 @@ export const PRACTICE_AREAS: PracticeArea[] = [
     title: "Employee Benefits",
     blurb: "Comprehensive employee benefit solutions that help you attract and retain talent while protecting your team's financial wellbeing.",
     blocks: [
-      { type: 'p', text: "Employee benefits are a crucial part of your company's value proposition. We help businesses design and implement benefit structures that balance cost with comprehensive protection for employees." },
+      { type: 'p', text: "Employee benefits are a crucial part of your company's value proposition and staff retention strategy. We help businesses design and implement benefit structures that balance cost with comprehensive protection for employees." },
       { type: 'label', text: "Employee benefit services include:" },
       { type: 'item', text: "Group life insurance" },
       { type: 'item', text: "Group disability cover" },
@@ -192,7 +198,7 @@ export const NEWS: NewsItem[] = [
   },
   {
     title: "The Connection Between Retirement and Estate Planning",
-    excerpt: "A retirement plan needs a solid estate plan behind it, while the wealth you build needs the right protection to preserve it along the way. These areas are more connected than many people realise.",
+    excerpt: "A retirement plan needs a solid estate plan behind it. All pension and retirement products do not go into the estate pot and therefore are not part of deemed assets which inflate an estate size. Understanding major death taxes—Estate Duty, Capital Gains Tax, Donations Tax, and Executor's Fees—is crucial for protecting your wealth.",
     url: "#",
     date: "2024"
   },

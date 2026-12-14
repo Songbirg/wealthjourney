@@ -31,7 +31,7 @@ function AboutPage() {
           <p className="eyebrow">About Wealth Journey Solutions</p>
           <h1 className="mt-3 text-4xl font-bold md:text-5xl">Protecting What You've Built</h1>
           <p className="mt-4 max-w-2xl text-lg text-paper/75">
-            Independent financial planning and intermediary services, founded in 2019 as part of MRN Group.
+            Independent financial planning and intermediary services, founded in 2019.
           </p>
         </div>
       </section>
@@ -44,7 +44,7 @@ function AboutPage() {
               Most people don't lose their wealth because of bad investments. They lose it because of overlooked details—a beneficiary nomination that was never updated, a will that was never signed, or a short-term insurance policy with a gap that only becomes visible when a claim is declined.
             </p>
             <p className="mb-4">
-              Wealth Journey Solutions (Pty) Ltd (WJS) is a South African financial planning and intermediary firm operating as part of MRN Group, a broad-based black-owned investment holding company. Founded in 2019 by financial planner and broker Donald Dama, we are based in the Johannesburg area, Gauteng.
+              Wealth Journey Solutions (Pty) Ltd (WJS) is a South African financial planning and intermediary firm. Founded in 2019 by financial planner and broker Donald Dama, we are based in the Johannesburg area, Gauteng.
             </p>
             <p className="mb-4">
               We provide independent, client-focused financial planning without the pressure of corporate sales targets standing between us and our clients' best interests. We are contracted to Momentum, Discovery, Liberty, Old Mutual, Capital Legacy, Allen Grey, Santam, and 1Life—giving us the flexibility to recommend what's truly best for your circumstances.
@@ -77,22 +77,6 @@ function AboutPage() {
                 <p className="mt-4 text-base leading-relaxed text-ink/75">{member.bio}</p>
               </article>
             ))}
-          </div>
-        </section>
-
-        <section className="mb-14">
-          <h2 className="eyebrow mb-6 border-b border-line pb-3">Part of MRN Group</h2>
-          <div className="prose prose-lg max-w-none text-ink/80">
-            <p className="mb-4">
-              Wealth Journey Solutions operates as part of MRN Group, a broad-based black-owned investment holding company. MRN Group includes subsidiaries such as:
-            </p>
-            <ul className="list-disc pl-6 space-y-2">
-              <li>Tendai ICT</li>
-              <li>MRN Civil & Construction</li>
-              <li>MRN Occupational Health & Safety</li>
-              <li>Astute IOT</li>
-              <li>MVB Consulting</li>
-            </ul>
           </div>
         </section>
       </div>

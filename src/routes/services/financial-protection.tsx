@@ -238,6 +238,13 @@ function FinancialProtectionPage() {
           <p className="mt-4 text-lg text-ink/60">
             By the end of our conversation, you'll know where you're protected and where there might be gaps.
           </p>
+          <div className="mt-8 flex flex-wrap justify-center gap-3 text-sm">
+            <span className="rounded-full bg-ink/5 px-4 py-2 font-medium text-ink">Single Professional</span>
+            <span className="rounded-full bg-ink/5 px-4 py-2 font-medium text-ink">Married</span>
+            <span className="rounded-full bg-ink/5 px-4 py-2 font-medium text-ink">Parenthood</span>
+            <span className="rounded-full bg-ink/5 px-4 py-2 font-medium text-ink">Looming Retirement</span>
+            <span className="rounded-full bg-ink/5 px-4 py-2 font-medium text-ink">Retired</span>
+          </div>
         </div>
       </section>
 
@@ -523,7 +530,7 @@ function FinancialProtectionPage() {
             </div>
             <div className="scroll-animate fade-scale delay-1 rounded-lg bg-paper/10 p-6 backdrop-blur-sm transition-all hover:bg-paper/15">
               <h3 className="mb-2 font-bold text-brass-light">What you'd need</h3>
-              <p className="text-sm text-paper/75">In each of the four situations</p>
+              <p className="text-sm text-paper/75">In each life stage</p>
             </div>
             <div className="scroll-animate slide-right delay-1 rounded-lg bg-paper/10 p-6 backdrop-blur-sm transition-all hover:bg-paper/15">
               <h3 className="mb-2 font-bold text-brass-light">Where the gaps are</h3>

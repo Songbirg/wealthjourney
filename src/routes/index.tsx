@@ -28,12 +28,12 @@ export const Route = createFileRoute("/")({
 const HERO_LINES = [
   "Independent Financial Planning",
   "Protecting What You've Built",
-  "Part of MRN Group • Founded 2019",
+  "Founded 2019",
 ];
 
 const ABOUT = [
   "What distinguishes us in our effort to guide clients through life's complex financial decisions:",
-  "We offer the \"Begin with the end in mind\" insurance solution structuring concept, ensuring crafting of solutions which guarantee high successful claims rate.",
+  "We offer the \"Begin with the end in mind\" insurance solution structuring concept, ensuring crafting of solutions which guarantee higher successful claims rate.",
   "This involves decoding insurance jargon so clients understand what they sign for, translation of technical definitions, exclusions and benefit claim triggers into plain language.",
 ];
 
@@ -145,7 +145,7 @@ function HomePage() {
           <div>
             <p className="eyebrow">What Distinguishes Us</p>
             <h2 className="mt-3 text-3xl font-bold text-ink md:text-4xl">
-              "Begin with the end in mind" - Solutions that guarantee high successful claims rate
+              "Begin with the end in mind" - Solutions that guarantee higher successful claims rate
             </h2>
             <Link
               to="/about"
