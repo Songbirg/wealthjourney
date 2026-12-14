@@ -16,9 +16,13 @@ import { Route as ContactRouteImport } from './routes/contact'
 import { Route as NewsRouteImport } from './routes/news'
 import { Route as ServicesIndexRouteImport } from './routes/services/index'
 import { Route as ServicesSlugRouteImport } from './routes/services/$slug'
+import { Route as ServicesBusinessAssuranceTaxManualRouteImport } from './routes/services/business-assurance-tax-manual'
+import { Route as ServicesBusinessInsuranceManualRouteImport } from './routes/services/business-insurance-manual'
 import { Route as ServicesBusinessRiskRouteImport } from './routes/services/business-risk'
+import { Route as ServicesCriticalIllnessRouteImport } from './routes/services/critical-illness'
 import { Route as ServicesEstatePlanningRouteImport } from './routes/services/estate-planning'
 import { Route as ServicesFinancialProtectionRouteImport } from './routes/services/financial-protection'
+import { Route as ServicesInvestmentPlanningRouteImport } from './routes/services/investment-planning'
 import { Route as ServicesLifeInsuranceRouteImport } from './routes/services/life-insurance'
 
 const IndexRoute = IndexRouteImport.update({
@@ -56,9 +60,26 @@ const ServicesSlugRoute = ServicesSlugRouteImport.update({
   path: '/services/$slug',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ServicesBusinessAssuranceTaxManualRoute =
+  ServicesBusinessAssuranceTaxManualRouteImport.update({
+    id: '/services/business-assurance-tax-manual',
+    path: '/services/business-assurance-tax-manual',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ServicesBusinessInsuranceManualRoute =
+  ServicesBusinessInsuranceManualRouteImport.update({
+    id: '/services/business-insurance-manual',
+    path: '/services/business-insurance-manual',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const ServicesBusinessRiskRoute = ServicesBusinessRiskRouteImport.update({
   id: '/services/business-risk',
   path: '/services/business-risk',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ServicesCriticalIllnessRoute = ServicesCriticalIllnessRouteImport.update({
+  id: '/services/critical-illness',
+  path: '/services/critical-illness',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ServicesEstatePlanningRoute = ServicesEstatePlanningRouteImport.update({
@@ -70,6 +91,12 @@ const ServicesFinancialProtectionRoute =
   ServicesFinancialProtectionRouteImport.update({
     id: '/services/financial-protection',
     path: '/services/financial-protection',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ServicesInvestmentPlanningRoute =
+  ServicesInvestmentPlanningRouteImport.update({
+    id: '/services/investment-planning',
+    path: '/services/investment-planning',
     getParentRoute: () => rootRouteImport,
   } as any)
 const ServicesLifeInsuranceRoute = ServicesLifeInsuranceRouteImport.update({
@@ -85,9 +112,13 @@ export interface FileRoutesByFullPath {
   '/contact': typeof ContactRoute
   '/news': typeof NewsRoute
   '/services/$slug': typeof ServicesSlugRoute
+  '/services/business-assurance-tax-manual': typeof ServicesBusinessAssuranceTaxManualRoute
+  '/services/business-insurance-manual': typeof ServicesBusinessInsuranceManualRoute
   '/services/business-risk': typeof ServicesBusinessRiskRoute
+  '/services/critical-illness': typeof ServicesCriticalIllnessRoute
   '/services/estate-planning': typeof ServicesEstatePlanningRoute
   '/services/financial-protection': typeof ServicesFinancialProtectionRoute
+  '/services/investment-planning': typeof ServicesInvestmentPlanningRoute
   '/services/life-insurance': typeof ServicesLifeInsuranceRoute
   '/services/': typeof ServicesIndexRoute
 }
@@ -98,9 +129,13 @@ export interface FileRoutesByTo {
   '/contact': typeof ContactRoute
   '/news': typeof NewsRoute
   '/services/$slug': typeof ServicesSlugRoute
+  '/services/business-assurance-tax-manual': typeof ServicesBusinessAssuranceTaxManualRoute
+  '/services/business-insurance-manual': typeof ServicesBusinessInsuranceManualRoute
   '/services/business-risk': typeof ServicesBusinessRiskRoute
+  '/services/critical-illness': typeof ServicesCriticalIllnessRoute
   '/services/estate-planning': typeof ServicesEstatePlanningRoute
   '/services/financial-protection': typeof ServicesFinancialProtectionRoute
+  '/services/investment-planning': typeof ServicesInvestmentPlanningRoute
   '/services/life-insurance': typeof ServicesLifeInsuranceRoute
   '/services': typeof ServicesIndexRoute
 }
@@ -112,9 +147,13 @@ export interface FileRoutesById {
   '/contact': typeof ContactRoute
   '/news': typeof NewsRoute
   '/services/$slug': typeof ServicesSlugRoute
+  '/services/business-assurance-tax-manual': typeof ServicesBusinessAssuranceTaxManualRoute
+  '/services/business-insurance-manual': typeof ServicesBusinessInsuranceManualRoute
   '/services/business-risk': typeof ServicesBusinessRiskRoute
+  '/services/critical-illness': typeof ServicesCriticalIllnessRoute
   '/services/estate-planning': typeof ServicesEstatePlanningRoute
   '/services/financial-protection': typeof ServicesFinancialProtectionRoute
+  '/services/investment-planning': typeof ServicesInvestmentPlanningRoute
   '/services/life-insurance': typeof ServicesLifeInsuranceRoute
   '/services/': typeof ServicesIndexRoute
 }
@@ -127,9 +166,13 @@ export interface FileRouteTypes {
     | '/contact'
     | '/news'
     | '/services/$slug'
+    | '/services/business-assurance-tax-manual'
+    | '/services/business-insurance-manual'
     | '/services/business-risk'
+    | '/services/critical-illness'
     | '/services/estate-planning'
     | '/services/financial-protection'
+    | '/services/investment-planning'
     | '/services/life-insurance'
     | '/services/'
   fileRoutesByTo: FileRoutesByTo
@@ -140,9 +183,13 @@ export interface FileRouteTypes {
     | '/contact'
     | '/news'
     | '/services/$slug'
+    | '/services/business-assurance-tax-manual'
+    | '/services/business-insurance-manual'
     | '/services/business-risk'
+    | '/services/critical-illness'
     | '/services/estate-planning'
     | '/services/financial-protection'
+    | '/services/investment-planning'
     | '/services/life-insurance'
     | '/services'
   id:
@@ -153,9 +200,13 @@ export interface FileRouteTypes {
     | '/contact'
     | '/news'
     | '/services/$slug'
+    | '/services/business-assurance-tax-manual'
+    | '/services/business-insurance-manual'
     | '/services/business-risk'
+    | '/services/critical-illness'
     | '/services/estate-planning'
     | '/services/financial-protection'
+    | '/services/investment-planning'
     | '/services/life-insurance'
     | '/services/'
   fileRoutesById: FileRoutesById
@@ -167,9 +218,13 @@ export interface RootRouteChildren {
   ContactRoute: typeof ContactRoute
   NewsRoute: typeof NewsRoute
   ServicesSlugRoute: typeof ServicesSlugRoute
+  ServicesBusinessAssuranceTaxManualRoute: typeof ServicesBusinessAssuranceTaxManualRoute
+  ServicesBusinessInsuranceManualRoute: typeof ServicesBusinessInsuranceManualRoute
   ServicesBusinessRiskRoute: typeof ServicesBusinessRiskRoute
+  ServicesCriticalIllnessRoute: typeof ServicesCriticalIllnessRoute
   ServicesEstatePlanningRoute: typeof ServicesEstatePlanningRoute
   ServicesFinancialProtectionRoute: typeof ServicesFinancialProtectionRoute
+  ServicesInvestmentPlanningRoute: typeof ServicesInvestmentPlanningRoute
   ServicesLifeInsuranceRoute: typeof ServicesLifeInsuranceRoute
   ServicesIndexRoute: typeof ServicesIndexRoute
 }
@@ -225,11 +280,32 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ServicesSlugRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/services/business-assurance-tax-manual': {
+      id: '/services/business-assurance-tax-manual'
+      path: '/services/business-assurance-tax-manual'
+      fullPath: '/services/business-assurance-tax-manual'
+      preLoaderRoute: typeof ServicesBusinessAssuranceTaxManualRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/services/business-insurance-manual': {
+      id: '/services/business-insurance-manual'
+      path: '/services/business-insurance-manual'
+      fullPath: '/services/business-insurance-manual'
+      preLoaderRoute: typeof ServicesBusinessInsuranceManualRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/services/business-risk': {
       id: '/services/business-risk'
       path: '/services/business-risk'
       fullPath: '/services/business-risk'
       preLoaderRoute: typeof ServicesBusinessRiskRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/services/critical-illness': {
+      id: '/services/critical-illness'
+      path: '/services/critical-illness'
+      fullPath: '/services/critical-illness'
+      preLoaderRoute: typeof ServicesCriticalIllnessRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/services/estate-planning': {
@@ -244,6 +320,13 @@ declare module '@tanstack/react-router' {
       path: '/services/financial-protection'
       fullPath: '/services/financial-protection'
       preLoaderRoute: typeof ServicesFinancialProtectionRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/services/investment-planning': {
+      id: '/services/investment-planning'
+      path: '/services/investment-planning'
+      fullPath: '/services/investment-planning'
+      preLoaderRoute: typeof ServicesInvestmentPlanningRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/services/life-insurance': {
@@ -263,9 +346,14 @@ const rootRouteChildren: RootRouteChildren = {
   ContactRoute: ContactRoute,
   NewsRoute: NewsRoute,
   ServicesSlugRoute: ServicesSlugRoute,
+  ServicesBusinessAssuranceTaxManualRoute:
+    ServicesBusinessAssuranceTaxManualRoute,
+  ServicesBusinessInsuranceManualRoute: ServicesBusinessInsuranceManualRoute,
   ServicesBusinessRiskRoute: ServicesBusinessRiskRoute,
+  ServicesCriticalIllnessRoute: ServicesCriticalIllnessRoute,
   ServicesEstatePlanningRoute: ServicesEstatePlanningRoute,
   ServicesFinancialProtectionRoute: ServicesFinancialProtectionRoute,
+  ServicesInvestmentPlanningRoute: ServicesInvestmentPlanningRoute,
   ServicesLifeInsuranceRoute: ServicesLifeInsuranceRoute,
   ServicesIndexRoute: ServicesIndexRoute,
 }

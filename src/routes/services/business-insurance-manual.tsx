@@ -39,6 +39,22 @@ function BusinessInsuranceManualPage() {
           <p className="mt-4 max-w-3xl text-lg text-paper/75">
             A comparison of the estate duty implications and cover-amount calculations across six types of business insurance arrangements (South African context: estate duty, SARS, DWT).
           </p>
+          <div className="mt-6 flex gap-4">
+            <Link
+              to="/services/business-assurance-tax-manual"
+              className="inline-flex items-center gap-2 rounded border border-green-400 bg-green-400 px-4 py-2 text-sm text-ink transition-all hover:bg-green-500"
+            >
+              Tax Implications Manual
+              <ArrowLeft className="h-4 w-4 rotate-180" />
+            </Link>
+            <Link
+              to="/services/business-risk"
+              className="inline-flex items-center gap-2 rounded border border-brass px-4 py-2 text-sm text-brass transition-all hover:bg-brass/10"
+            >
+              <ArrowLeft className="h-4 w-4" />
+              Back to Business Risk
+            </Link>
+          </div>
         </div>
       </section>
 
