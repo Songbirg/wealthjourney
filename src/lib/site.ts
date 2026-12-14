@@ -184,6 +184,40 @@ export const PRACTICE_AREAS: PracticeArea[] = [
       { name: "Donald Dama", email: "donald@wealthjourney.co.za" }
     ],
   },
+  {
+    slug: "investment-planning",
+    title: "Investment Planning",
+    category: 'personal',
+    blurb: "Tax-efficient investment structures and inflation-beating strategies for building long-term wealth.",
+    blocks: [
+      { type: 'p', text: "Investment planning is about choosing the most tax-efficient structures and implementing inflation-beating investment strategies. We help high earners and families build wealth through smart investment vehicles that offer tax benefits, creditor protection, and long-term growth." },
+      { type: 'label', text: "Key benefits of structured investment planning:" },
+      { type: 'item', text: "Tax capped at 30% for high earners according to legislation" },
+      { type: 'item', text: "Available as once-off or recurring investments" },
+      { type: 'item', text: "Suitable for education funding" },
+      { type: 'item', text: "Can help pay off home loans earlier than original loan term" },
+      { type: 'item', text: "Power of compounding interest builds wealth over time" },
+      { type: 'item', text: "Investments accepted by financiers as surety" },
+      { type: 'item', text: "Protected from creditors" },
+      { type: 'item', text: "Access to special investment vehicles (tranches) with above-average returns" },
+      { type: 'item', text: "Beneficiary nomination avoids executor handling, saving on executor's fees" },
+      { type: 'item', text: "If insolvent policyholder dies, trustee of insolvent estate has no claim on proceeds (when beneficiary is nominated)" },
+      { type: 'label', text: "Common investment goals we help with:" },
+      { type: 'item', text: "Building an education fund for children" },
+      { type: 'item', text: "Early home loan settlement strategies" },
+      { type: 'item', text: "Retirement capital accumulation" },
+      { type: 'item', text: "Tax-efficient wealth building" },
+      { type: 'item', text: "Estate liquidity planning" },
+      { type: 'p', text: "Payouts are generally received net of tax, making these structures particularly attractive for high earners looking to maximize after-tax returns." }
+    ],
+    faqs: [
+      { q: "Why are investment policies better than direct investments?", a: "Investment policies offer several advantages: tax efficiency (capped at 30%), creditor protection, beneficiary nominations that bypass estate administration, and they can be used as surety with financiers. The power of compounding within these structures builds significant wealth over time." },
+      { q: "How do beneficiary nominations save on costs?", a: "When you nominate a beneficiary on an investment policy, the proceeds pass directly to them without going through your estate. This means the executor doesn't handle these funds, saving you the 3.5% + VAT executor's fee, and your beneficiaries receive the money faster." }
+    ],
+    people: [
+      { name: "Donald Dama", email: "donald@wealthjourney.co.za" }
+    ],
+  },
 ];
 
 export type TeamMember = { name: string; role: string; bio: string };
