@@ -30,6 +30,7 @@ export const NAV = [
   { label: 'Home', href: '/' },
   { label: 'Services', href: '/services' },
   { label: 'About Us', href: '/about' },
+  { label: 'Tax Guide', href: '/tax-guide' },
   { label: 'Contact Us', href: '/contact' },
 ] as const;
 
