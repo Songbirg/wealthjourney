@@ -478,7 +478,7 @@ function TaxGuidePage() {
             </div>
 
             <p className="mb-4 text-sm leading-relaxed text-ink">
-              If the accommodation to which that allowance or advance relates is outside the Republic of South Africa, a specific amount per country is deemed to have been expended. Details of these amounts are published on the SARS website (www.sars.gov.za), under the Legal Counsel > Secondary Legislation > Income Tax Notices webpages.
+              If the accommodation to which that allowance or advance relates is outside the Republic of South Africa, a specific amount per country is deemed to have been expended. Details of these amounts are published on the SARS website (www.sars.gov.za), under the Legal Counsel {`>`} Secondary Legislation {`>`} Income Tax Notices webpages.
             </p>
 
             <p className="text-sm leading-relaxed text-ink">
