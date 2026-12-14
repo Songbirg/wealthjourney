@@ -184,25 +184,64 @@ function HomePage() {
           </h2>
         </div>
 
-        <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-          {PRACTICE_AREAS.map((area, index) => (
-            <Link
-              key={area.slug}
-              to="/services/$slug"
-              params={{ slug: area.slug }}
-              className="group bg-card border border-line p-7 transition-all hover:border-brass hover:shadow-lg"
-              style={{
-                animation: `slideIn 0.5s ease-out ${index * 0.1}s both`,
-              }}
-            >
-              <h3 className="text-xl font-bold text-ink group-hover:text-brass transition-colors">{area.title}</h3>
-              <p className="mt-3 text-sm leading-relaxed text-muted-foreground line-clamp-3">{area.blurb}</p>
-              <span className="mt-5 inline-flex items-center gap-2 text-xs font-semibold tracking-widest uppercase text-brass">
-                Learn More
-                <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-1" />
-              </span>
-            </Link>
-          ))}
+        {/* Personal Financial Planning */}
+        <div className="mb-12">
+          <h3 className="mb-6 flex items-center gap-2 text-xl font-bold text-ink">
+            <div className="flex h-8 w-8 items-center justify-center rounded-full bg-brass/10">
+              <span className="text-brass text-sm">👤</span>
+            </div>
+            Personal Financial Planning
+          </h3>
+          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            {PRACTICE_AREAS.filter(area => area.category === 'personal').map((area, index) => (
+              <Link
+                key={area.slug}
+                to="/services/$slug"
+                params={{ slug: area.slug }}
+                className="group bg-card border border-line p-7 transition-all hover:border-brass hover:shadow-lg"
+                style={{
+                  animation: `slideIn 0.5s ease-out ${index * 0.1}s both`,
+                }}
+              >
+                <h4 className="text-xl font-bold text-ink group-hover:text-brass transition-colors">{area.title}</h4>
+                <p className="mt-3 text-sm leading-relaxed text-muted-foreground line-clamp-3">{area.blurb}</p>
+                <span className="mt-5 inline-flex items-center gap-2 text-xs font-semibold tracking-widest uppercase text-brass">
+                  Learn More
+                  <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-1" />
+                </span>
+              </Link>
+            ))}
+          </div>
+        </div>
+
+        {/* Business Assurance */}
+        <div>
+          <h3 className="mb-6 flex items-center gap-2 text-xl font-bold text-ink">
+            <div className="flex h-8 w-8 items-center justify-center rounded-full bg-brass/10">
+              <span className="text-brass text-sm">💼</span>
+            </div>
+            Business Assurance
+          </h3>
+          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-2">
+            {PRACTICE_AREAS.filter(area => area.category === 'business').map((area, index) => (
+              <Link
+                key={area.slug}
+                to="/services/$slug"
+                params={{ slug: area.slug }}
+                className="group bg-card border border-line p-7 transition-all hover:border-brass hover:shadow-lg"
+                style={{
+                  animation: `slideIn 0.5s ease-out ${(index + 3) * 0.1}s both`,
+                }}
+              >
+                <h4 className="text-xl font-bold text-ink group-hover:text-brass transition-colors">{area.title}</h4>
+                <p className="mt-3 text-sm leading-relaxed text-muted-foreground line-clamp-3">{area.blurb}</p>
+                <span className="mt-5 inline-flex items-center gap-2 text-xs font-semibold tracking-widest uppercase text-brass">
+                  Learn More
+                  <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-1" />
+                </span>
+              </Link>
+            ))}
+          </div>
         </div>
       </section>
 

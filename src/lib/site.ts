@@ -8,6 +8,7 @@ export type PracticeArea = {
   slug: string;
   title: string;
   blurb: string;
+  category: 'personal' | 'business';
   blocks: ContentBlock[];
   faqs: { q: string; a: string }[];
   people: { name: string; email: string }[];
@@ -36,6 +37,7 @@ export const PRACTICE_AREAS: PracticeArea[] = [
   {
     slug: "financial-protection",
     title: "Financial Protection",
+    category: 'personal',
     blurb: "Protecting every stage of your financial journey—from disability and critical illness to retirement and estate planning.",
     blocks: [
       { type: 'p', text: "We insure the car and the house without thinking twice, but the income that pays for them often goes unprotected. Your ability to earn is your biggest asset." },
@@ -57,6 +59,7 @@ export const PRACTICE_AREAS: PracticeArea[] = [
   {
     slug: "estate-planning",
     title: "Estate Planning",
+    category: 'personal',
     blurb: "Protect what you've built with comprehensive estate planning that ensures your wealth passes to your beneficiaries as intended.",
     blocks: [
       { type: 'p', text: "Estate planning is more than just writing a will. It's about ensuring your financial plan works properly when you're no longer there to manage it. We help identify both personal estate and business risks which may lead to, for example, business interests leaving loved ones destitute as death often triggers several costs at once." },
@@ -87,6 +90,7 @@ export const PRACTICE_AREAS: PracticeArea[] = [
   {
     slug: "critical-illness",
     title: "Critical Illness",
+    category: 'personal',
     blurb: "Financial protection when you need it most—ensuring you can focus on recovery without worrying about income loss.",
     blocks: [
       { type: 'p', text: "Critical illness cover provides a lump sum payment if you're diagnosed with a serious condition like cancer, heart attack, or stroke. This money can be used to cover medical expenses, household costs, or income replacement while you recover." },
@@ -109,6 +113,7 @@ export const PRACTICE_AREAS: PracticeArea[] = [
   {
     slug: "business-risk",
     title: "Business Risk",
+    category: 'business',
     blurb: "Protect your business from the financial impact of losing key people, with tailored risk solutions for business owners and partners.",
     blocks: [
       { type: 'p', text: "Business risk insurance protects your company from the financial consequences of losing a key person—whether through death, disability, or critical illness. It ensures business continuity and protects the interests of partners, shareholders, and families." },
@@ -132,6 +137,7 @@ export const PRACTICE_AREAS: PracticeArea[] = [
   {
     slug: "employee-benefits",
     title: "Employee Benefits",
+    category: 'business',
     blurb: "Comprehensive employee benefit solutions that help you attract and retain talent while protecting your team's financial wellbeing.",
     blocks: [
       { type: 'p', text: "Employee benefits are a crucial part of your company's value proposition and staff retention strategy. We help businesses design and implement benefit structures that balance cost with comprehensive protection for employees." },
@@ -156,6 +162,7 @@ export const PRACTICE_AREAS: PracticeArea[] = [
   {
     slug: "life-insurance",
     title: "Life Insurance",
+    category: 'personal',
     blurb: "Protect your family's financial future with comprehensive life insurance covering death, disability, and critical illness.",
     blocks: [
       { type: 'p', text: "Life insurance ensures your family is financially protected when they need it most. It's about replacing your income, settling debts, and maintaining your family's lifestyle if something happens to you." },
