@@ -118,8 +118,13 @@ function PersonalFinancialPlanningPage() {
           }`}
         >
           <div className="relative mb-10 overflow-hidden rounded-2xl bg-gradient-to-br from-blue-900 via-blue-800 to-blue-900 p-10 text-center text-paper">
-            <div className="absolute inset-0 z-0 opacity-20">
-              <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_50%,rgba(255,255,255,0.1),transparent_70%)]"></div>
+            <div className="absolute inset-0 z-0">
+              <img 
+                src="/img/disability-bg.png" 
+                alt="" 
+                className="h-full w-full object-cover opacity-30"
+              />
+              <div className="absolute inset-0 bg-gradient-to-br from-blue-900/80 via-blue-800/70 to-blue-900/80"></div>
             </div>
             <div className="relative z-10 mx-auto mb-4 flex h-20 w-20 items-center justify-center rounded-full bg-blue-50">
               <Shield className="h-10 w-10 text-blue-600" />
@@ -190,8 +195,13 @@ function PersonalFinancialPlanningPage() {
           }`}
         >
           <div className="relative mb-10 overflow-hidden rounded-2xl bg-gradient-to-br from-red-900 via-red-800 to-red-900 p-10 text-center text-paper">
-            <div className="absolute inset-0 z-0 opacity-20">
-              <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_50%,rgba(255,255,255,0.1),transparent_70%)]"></div>
+            <div className="absolute inset-0 z-0">
+              <img 
+                src="/img/critical-illness-bg.jpg" 
+                alt="" 
+                className="h-full w-full object-cover opacity-30"
+              />
+              <div className="absolute inset-0 bg-gradient-to-br from-red-900/80 via-red-800/70 to-red-900/80"></div>
             </div>
             <div className="relative z-10 mx-auto mb-4 flex h-20 w-20 items-center justify-center rounded-full bg-red-50">
               <Heart className="h-10 w-10 text-red-600" />
@@ -244,8 +254,13 @@ function PersonalFinancialPlanningPage() {
           }`}
         >
           <div className="relative mb-10 overflow-hidden rounded-2xl bg-gradient-to-br from-green-900 via-green-800 to-green-900 p-10 text-center text-paper">
-            <div className="absolute inset-0 z-0 opacity-20">
-              <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_50%,rgba(255,255,255,0.1),transparent_70%)]"></div>
+            <div className="absolute inset-0 z-0">
+              <img 
+                src="/img/retirement-planning-bg.jpg" 
+                alt="" 
+                className="h-full w-full object-cover opacity-30"
+              />
+              <div className="absolute inset-0 bg-gradient-to-br from-green-900/80 via-green-800/70 to-green-900/80"></div>
             </div>
             <div className="relative z-10 mx-auto mb-4 flex h-20 w-20 items-center justify-center rounded-full bg-green-50">
               <Sunset className="h-10 w-10 text-green-600" />
@@ -300,8 +315,13 @@ function PersonalFinancialPlanningPage() {
           }`}
         >
           <div className="relative mb-10 overflow-hidden rounded-2xl bg-gradient-to-br from-purple-900 via-purple-800 to-purple-900 p-10 text-center text-paper">
-            <div className="absolute inset-0 z-0 opacity-20">
-              <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_50%,rgba(255,255,255,0.1),transparent_70%)]"></div>
+            <div className="absolute inset-0 z-0">
+              <img 
+                src="/img/life-cover-bg.jpg" 
+                alt="" 
+                className="h-full w-full object-cover opacity-30"
+              />
+              <div className="absolute inset-0 bg-gradient-to-br from-purple-900/80 via-purple-800/70 to-purple-900/80"></div>
             </div>
             <div className="relative z-10 mx-auto mb-4 flex h-20 w-20 items-center justify-center rounded-full bg-purple-50">
               <Users className="h-10 w-10 text-purple-600" />
@@ -386,8 +406,13 @@ function PersonalFinancialPlanningPage() {
           }`}
         >
           <div className="relative mb-10 overflow-hidden rounded-2xl bg-gradient-to-br from-amber-900 via-amber-800 to-amber-900 p-10 text-center text-paper">
-            <div className="absolute inset-0 z-0 opacity-20">
-              <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_50%,rgba(255,255,255,0.1),transparent_70%)]"></div>
+            <div className="absolute inset-0 z-0">
+              <img 
+                src="/img/estate-planning-bg.webp" 
+                alt="" 
+                className="h-full w-full object-cover opacity-30"
+              />
+              <div className="absolute inset-0 bg-gradient-to-br from-amber-900/80 via-amber-800/70 to-amber-900/80"></div>
             </div>
             <div className="relative z-10 mx-auto mb-4 flex h-20 w-20 items-center justify-center rounded-full bg-amber-50">
               <FileText className="h-10 w-10 text-amber-600" />
