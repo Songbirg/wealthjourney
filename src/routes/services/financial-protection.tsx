@@ -1,5 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { ArrowLeft, Shield, Heart, Sunset, Users, FileText, Briefcase, CheckSquare, Scale, DollarSign, AlertCircle, ArrowRight, Plus } from "lucide-react";
+import { ArrowLeft, Shield, Heart, Sunset, Users, FileText, Briefcase, CheckSquare, Scale, DollarSign, AlertCircle, ArrowRight, Plus, CheckCircle2 } from "lucide-react";
 import { useEffect, useState } from "react";
 
 export const Route = createFileRoute("/services/financial-protection")({
@@ -161,6 +161,17 @@ function PersonalFinancialPlanningPage() {
             </div>
           </div>
 
+          {/* Question prompt */}
+          <div className="scroll-animate fade-scale mb-6 rounded-lg border-2 border-brass/30 bg-brass/10 p-6">
+            <div className="flex items-start gap-3">
+              <AlertCircle className="mt-1 h-6 w-6 shrink-0 text-brass" />
+              <div>
+                <p className="text-sm font-semibold uppercase tracking-widest text-brass mb-2">PARDON ME FOR ASKING</p>
+                <p className="text-base text-ink">"If you couldn't work for six months, how would you pay the bills?  How long would your savings last?"</p>
+              </div>
+            </div>
+          </div>
+
           {/* Line 6 as highlighted summary */}
           <div className="scroll-animate slide-up rounded-lg border-2 border-blue-400 bg-blue-50 p-6">
             <p className="text-center text-base font-medium text-ink">"The monthly income replaces your salary; the lump sum deals with the bigger once-off costs."</p>
@@ -210,8 +221,42 @@ function PersonalFinancialPlanningPage() {
             <h2 className="relative z-10 text-4xl font-bold">Critical illness, Dread disease or severe illness cover</h2>
           </div>
 
+          {/* Cost breakdown header */}
+          <div className="scroll-animate slide-up mb-6 rounded-lg border-2 border-red-400 bg-red-50 p-6">
+            <h3 className="mb-4 text-xl font-bold text-ink">Surviving a serious illness can be costly</h3>
+            <div className="grid gap-3 sm:grid-cols-2">
+              <div className="flex items-center gap-2">
+                <CheckCircle2 className="h-5 w-5 text-red-600" />
+                <span className="text-sm text-ink">Treatment shortfalls</span>
+              </div>
+              <div className="flex items-center gap-2">
+                <CheckCircle2 className="h-5 w-5 text-red-600" />
+                <span className="text-sm text-ink">Specialists</span>
+              </div>
+              <div className="flex items-center gap-2">
+                <CheckCircle2 className="h-5 w-5 text-red-600" />
+                <span className="text-sm text-ink">Travel and home care</span>
+              </div>
+              <div className="flex items-center gap-2">
+                <CheckCircle2 className="h-5 w-5 text-red-600" />
+                <span className="text-sm text-ink">Spouse taking time off</span>
+              </div>
+            </div>
+          </div>
+
+          {/* Question prompt */}
+          <div className="scroll-animate fade-scale mb-6 rounded-lg border-2 border-brass/30 bg-brass/10 p-6">
+            <div className="flex items-start gap-3">
+              <AlertCircle className="mt-1 h-6 w-6 shrink-0 text-brass" />
+              <div>
+                <p className="text-sm font-semibold uppercase tracking-widest text-brass mb-2">PARDON ME FOR ASKING</p>
+                <p className="text-base text-ink">"If you were diagnosed tomorrow, how would you cover the costs your medical aid doesn't?"</p>
+              </div>
+            </div>
+          </div>
+
           {/* Three-step mini-flow */}
-          <div className="grid gap-6 md:grid-cols-3">
+          <div className="grid gap-6 md:grid-cols-3 mb-6">
             <div className="scroll-animate slide-left rounded-lg border border-red-200 bg-red-50 p-6">
               <div className="mb-3 flex h-10 w-10 items-center justify-center rounded-full bg-red-600 text-sm font-bold text-white">1</div>
               <p className="text-sm leading-relaxed text-ink">"Our inactive lifestyles and modern diets make these illnesses more common."</p>
@@ -223,6 +268,23 @@ function PersonalFinancialPlanningPage() {
             <div className="scroll-animate slide-right delay-1 rounded-lg border border-red-200 bg-red-50 p-6">
               <div className="mb-3 flex h-10 w-10 items-center justify-center rounded-full bg-red-600 text-sm font-bold text-white">3</div>
               <p className="text-sm leading-relaxed text-ink">"Thanks to modern medicine, many people survive, however recovery can be long and expensive."</p>
+            </div>
+          </div>
+
+          {/* Two covers comparison */}
+          <div className="scroll-animate slide-up">
+            <h3 className="mb-4 text-center text-xl font-bold text-ink">Two covers, two different triggers</h3>
+            <div className="grid gap-6 md:grid-cols-2">
+              <div className="rounded-lg border-2 border-blue-300 bg-blue-50 p-6 text-center">
+                <Shield className="mx-auto mb-3 h-10 w-10 text-blue-600" />
+                <h4 className="mb-2 text-lg font-bold text-blue-900">Disability cover</h4>
+                <p className="text-sm text-ink/80">Pays when you can't work</p>
+              </div>
+              <div className="rounded-lg border-2 border-red-300 bg-red-50 p-6 text-center">
+                <Heart className="mx-auto mb-3 h-10 w-10 text-red-600" />
+                <h4 className="mb-2 text-lg font-bold text-red-900">Critical illness cover</h4>
+                <p className="text-sm text-ink/80">Pays when you're diagnosed, whether or not you can still work</p>
+              </div>
             </div>
           </div>
 
@@ -280,10 +342,52 @@ function PersonalFinancialPlanningPage() {
           </div>
 
           {/* Line 3 as callout */}
-          <div className="scroll-animate slide-up rounded-lg bg-green-100 p-6">
+          <div className="scroll-animate slide-up mb-6 rounded-lg bg-green-100 p-6">
             <div className="flex items-start gap-3">
               <Sunset className="mt-1 h-6 w-6 shrink-0 text-green-600" />
               <p className="text-base leading-relaxed text-ink">"Retirement could last 20 or 30 years, so the earlier we plan, the less you need to put away each month."</p>
+            </div>
+          </div>
+
+          {/* Tax benefits showcase */}
+          <div className="scroll-animate fade-scale mb-6 grid gap-4 md:grid-cols-2">
+            <div className="rounded-lg border-2 border-green-300 bg-white p-6 text-center">
+              <div className="mb-2 text-5xl font-bold text-green-600">27.5%</div>
+              <p className="text-sm text-ink/80">of income tax-deductible</p>
+            </div>
+            <div className="rounded-lg border-2 border-green-300 bg-white p-6 text-center">
+              <div className="mb-2 text-5xl font-bold text-green-600">R430,000</div>
+              <p className="text-sm text-ink/80">annual cap, up from R350,000</p>
+            </div>
+          </div>
+
+          {/* Tools that make saving easier */}
+          <div className="scroll-animate slide-up mb-6">
+            <h3 className="mb-4 text-xl font-bold text-ink">Tools that make saving easier</h3>
+            <div className="space-y-4">
+              <div className="rounded-lg border border-green-200 bg-white p-6">
+                <h4 className="mb-2 text-lg font-bold text-green-700">Retirement annuity</h4>
+                <p className="text-sm text-ink/80">"Tax-deductible contributions, tax-free growth inside the fund and protection from creditors (Excluded from death taxes)"</p>
+              </div>
+              <div className="rounded-lg border border-green-200 bg-white p-6">
+                <h4 className="mb-2 text-lg font-bold text-green-700">Two-pot system</h4>
+                <p className="text-sm text-ink/80">"One-third to a savings pot you can access once a tax year; two-thirds kept for retirement. Withdrawing now reduces income later."</p>
+              </div>
+              <div className="rounded-lg border border-green-200 bg-white p-6">
+                <h4 className="mb-2 text-lg font-bold text-green-700">Tax-free savings</h4>
+                <p className="text-sm text-ink/80">"Up to R46,000 a year (R500,000 lifetime) with no tax on growth: a useful top-up."</p>
+              </div>
+            </div>
+          </div>
+
+          {/* Question prompt */}
+          <div className="scroll-animate slide-up rounded-lg border-2 border-brass/30 bg-brass/10 p-6">
+            <div className="flex items-start gap-3">
+              <AlertCircle className="mt-1 h-6 w-6 shrink-0 text-brass" />
+              <div>
+                <p className="text-sm font-semibold uppercase tracking-widest text-brass mb-2">I AM CURIOUS TO KNOW</p>
+                <p className="text-base text-ink">"At what age would you like to retire, and on what monthly income (in today's money)?"</p>
+              </div>
             </div>
           </div>
 
