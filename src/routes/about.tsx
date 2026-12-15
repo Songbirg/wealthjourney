@@ -8,7 +8,7 @@ export const Route = createFileRoute("/about")({
       {
         name: "description",
         content:
-          "Founded in 2019 by financial planner Donald Dama, Wealth Journey Solutions provides independent financial planning as part of MRN Group.",
+          "Founded in 2019 by financial planner Donald Dama, Wealth Journey Solutions provides independent financial planning services.",
       },
       { property: "og:title", content: "About Us | Wealth Journey Solutions" },
       {

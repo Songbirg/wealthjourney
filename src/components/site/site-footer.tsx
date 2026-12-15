@@ -13,7 +13,7 @@ export function SiteFooter() {
             <div className="text-xs tracking-widest uppercase text-brass-light mt-1">Wealth Journey Solutions</div>
           </div>
           <p className="mt-5 max-w-xs text-sm leading-relaxed">
-            Independent financial planning and intermediary services. Part of MRN Group, a broad-based black-owned investment holding company.
+            Independent financial planning and intermediary services.
           </p>
         </div>
 
@@ -91,12 +91,9 @@ export function SiteFooter() {
       </div>
 
       <div className="border-t border-paper/10">
-        <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-3 px-6 py-5 text-xs text-paper/50">
+        <div className="mx-auto flex max-w-7xl items-center justify-center px-6 py-5 text-xs text-paper/50">
           <span>
             Copyright © {new Date().getFullYear()} Wealth Journey Solutions (Pty) Ltd | All Rights Reserved
-          </span>
-          <span>
-            Part of MRN Group
           </span>
         </div>
       </div>
