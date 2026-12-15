@@ -171,6 +171,43 @@ export const PRACTICE_AREAS: PracticeArea[] = [
     ],
   },
   {
+    slug: "commercial-insurance",
+    title: "Commercial Lines Insurance",
+    category: 'business',
+    blurb: "Comprehensive insurance for businesses covering property, casualty, liability, and specialized risks tailored to your industry.",
+    blocks: [
+      { type: 'p', text: "Commercial lines insurance helps businesses safeguard their assets and operations by offering coverage tailored to specific industry risks and needs." },
+      { type: 'p', text: "Commercial lines insurance includes property and casualty coverage for businesses, shielding them from losses they cannot cover on their own, and enabling them to continue operating even under risky circumstances. Commercial line insurance differs from personal insurance because it is for businesses and doesn't protect personal possessions." },
+      { type: 'label', text: "Key Takeaways:" },
+      { type: 'item', text: "Commercial lines insurance offers property and casualty coverage designed for businesses" },
+      { type: 'item', text: "This insurance helps businesses manage risks, such as lawsuits and natural disasters" },
+      { type: 'item', text: "Types of commercial lines insurance include workers' compensation, general liability, and builder's risk" },
+      { type: 'item', text: "Small businesses often require commercial coverage, as homeowners' insurance typically doesn't cover business activities" },
+      { type: 'item', text: "The cost of commercial insurance varies based on the type of business, number of employees, and coverage needs" },
+      { type: 'label', text: "What Commercial Lines Insurance Covers:" },
+      { type: 'p', text: "All businesses should purchase commercial lines insurance to protect against financial loss. Each policy is tailored to the type of business covered and the client's unique needs." },
+      { type: 'p', text: "A structural engineering firm might need professional liability insurance for negligence claims related to design, inspections, and construction oversight. They could also obtain general project coverage and protection against punitive damages." },
+      { type: 'label', text: "Types of Commercial Lines Insurance:" },
+      { type: 'item', text: "Workers' Compensation - Protects employees and employers in case of work-related injuries or illnesses" },
+      { type: 'item', text: "General Liability Insurance - Covers third-party bodily injury, property damage, and advertising injury claims" },
+      { type: 'item', text: "Professional Liability Insurance (Malpractice) - Protects against negligence claims and professional errors" },
+      { type: 'item', text: "Builder's Risk Insurance - Covers buildings under construction or renovation" },
+      { type: 'item', text: "Commercial Auto Insurance - Protects business vehicles and drivers" },
+      { type: 'item', text: "Business Interruption Insurance - Covers lost income when operations are disrupted" },
+      { type: 'item', text: "Commercial Property Insurance - Protects buildings, equipment, inventory, and furniture" },
+      { type: 'p', text: "Small- and home-based business owners should consider acquiring a commercial line of insurance because homeowners' insurance typically provides limited or no coverage for business activities." },
+      { type: 'p', text: "Premiums vary based on business types, size, and location. We help you assess your business risks and find the right coverage at competitive rates." }
+    ],
+    faqs: [
+      { q: "What's the difference between commercial and personal insurance?", a: "Commercial lines insurance is specifically designed for business operations and assets, while personal insurance protects individual possessions and liabilities. Homeowners' insurance typically provides little to no coverage for business activities conducted from home." },
+      { q: "What types of businesses need commercial insurance?", a: "All businesses should have commercial insurance to protect against financial loss. This includes small businesses, home-based businesses, contractors, professional services firms, retail stores, manufacturers, and any entity engaged in commercial activities." },
+      { q: "How much does commercial insurance cost?", a: "Premiums vary significantly based on your business type, size, number of employees, location, revenue, and the specific coverages you need. We provide customized quotes tailored to your unique business circumstances and risk profile." }
+    ],
+    people: [
+      { name: "Donald Dama", email: "donald@wealthjourney.co.za" }
+    ],
+  },
+  {
     slug: "life-insurance",
     title: "Life Insurance",
     category: 'personal',

@@ -20,6 +20,7 @@ import { Route as ServicesSlugRouteImport } from './routes/services/$slug'
 import { Route as ServicesBusinessAssuranceTaxManualRouteImport } from './routes/services/business-assurance-tax-manual'
 import { Route as ServicesBusinessInsuranceManualRouteImport } from './routes/services/business-insurance-manual'
 import { Route as ServicesBusinessRiskRouteImport } from './routes/services/business-risk'
+import { Route as ServicesCommercialInsuranceRouteImport } from './routes/services/commercial-insurance'
 import { Route as ServicesCriticalIllnessRouteImport } from './routes/services/critical-illness'
 import { Route as ServicesEstatePlanningRouteImport } from './routes/services/estate-planning'
 import { Route as ServicesFinancialProtectionRouteImport } from './routes/services/financial-protection'
@@ -83,6 +84,12 @@ const ServicesBusinessRiskRoute = ServicesBusinessRiskRouteImport.update({
   path: '/services/business-risk',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ServicesCommercialInsuranceRoute =
+  ServicesCommercialInsuranceRouteImport.update({
+    id: '/services/commercial-insurance',
+    path: '/services/commercial-insurance',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const ServicesCriticalIllnessRoute = ServicesCriticalIllnessRouteImport.update({
   id: '/services/critical-illness',
   path: '/services/critical-illness',
@@ -122,6 +129,7 @@ export interface FileRoutesByFullPath {
   '/services/business-assurance-tax-manual': typeof ServicesBusinessAssuranceTaxManualRoute
   '/services/business-insurance-manual': typeof ServicesBusinessInsuranceManualRoute
   '/services/business-risk': typeof ServicesBusinessRiskRoute
+  '/services/commercial-insurance': typeof ServicesCommercialInsuranceRoute
   '/services/critical-illness': typeof ServicesCriticalIllnessRoute
   '/services/estate-planning': typeof ServicesEstatePlanningRoute
   '/services/financial-protection': typeof ServicesFinancialProtectionRoute
@@ -140,6 +148,7 @@ export interface FileRoutesByTo {
   '/services/business-assurance-tax-manual': typeof ServicesBusinessAssuranceTaxManualRoute
   '/services/business-insurance-manual': typeof ServicesBusinessInsuranceManualRoute
   '/services/business-risk': typeof ServicesBusinessRiskRoute
+  '/services/commercial-insurance': typeof ServicesCommercialInsuranceRoute
   '/services/critical-illness': typeof ServicesCriticalIllnessRoute
   '/services/estate-planning': typeof ServicesEstatePlanningRoute
   '/services/financial-protection': typeof ServicesFinancialProtectionRoute
@@ -159,6 +168,7 @@ export interface FileRoutesById {
   '/services/business-assurance-tax-manual': typeof ServicesBusinessAssuranceTaxManualRoute
   '/services/business-insurance-manual': typeof ServicesBusinessInsuranceManualRoute
   '/services/business-risk': typeof ServicesBusinessRiskRoute
+  '/services/commercial-insurance': typeof ServicesCommercialInsuranceRoute
   '/services/critical-illness': typeof ServicesCriticalIllnessRoute
   '/services/estate-planning': typeof ServicesEstatePlanningRoute
   '/services/financial-protection': typeof ServicesFinancialProtectionRoute
@@ -179,6 +189,7 @@ export interface FileRouteTypes {
     | '/services/business-assurance-tax-manual'
     | '/services/business-insurance-manual'
     | '/services/business-risk'
+    | '/services/commercial-insurance'
     | '/services/critical-illness'
     | '/services/estate-planning'
     | '/services/financial-protection'
@@ -197,6 +208,7 @@ export interface FileRouteTypes {
     | '/services/business-assurance-tax-manual'
     | '/services/business-insurance-manual'
     | '/services/business-risk'
+    | '/services/commercial-insurance'
     | '/services/critical-illness'
     | '/services/estate-planning'
     | '/services/financial-protection'
@@ -215,6 +227,7 @@ export interface FileRouteTypes {
     | '/services/business-assurance-tax-manual'
     | '/services/business-insurance-manual'
     | '/services/business-risk'
+    | '/services/commercial-insurance'
     | '/services/critical-illness'
     | '/services/estate-planning'
     | '/services/financial-protection'
@@ -234,6 +247,7 @@ export interface RootRouteChildren {
   ServicesBusinessAssuranceTaxManualRoute: typeof ServicesBusinessAssuranceTaxManualRoute
   ServicesBusinessInsuranceManualRoute: typeof ServicesBusinessInsuranceManualRoute
   ServicesBusinessRiskRoute: typeof ServicesBusinessRiskRoute
+  ServicesCommercialInsuranceRoute: typeof ServicesCommercialInsuranceRoute
   ServicesCriticalIllnessRoute: typeof ServicesCriticalIllnessRoute
   ServicesEstatePlanningRoute: typeof ServicesEstatePlanningRoute
   ServicesFinancialProtectionRoute: typeof ServicesFinancialProtectionRoute
@@ -321,6 +335,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ServicesBusinessRiskRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/services/commercial-insurance': {
+      id: '/services/commercial-insurance'
+      path: '/services/commercial-insurance'
+      fullPath: '/services/commercial-insurance'
+      preLoaderRoute: typeof ServicesCommercialInsuranceRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/services/critical-illness': {
       id: '/services/critical-illness'
       path: '/services/critical-illness'
@@ -371,6 +392,7 @@ const rootRouteChildren: RootRouteChildren = {
     ServicesBusinessAssuranceTaxManualRoute,
   ServicesBusinessInsuranceManualRoute: ServicesBusinessInsuranceManualRoute,
   ServicesBusinessRiskRoute: ServicesBusinessRiskRoute,
+  ServicesCommercialInsuranceRoute: ServicesCommercialInsuranceRoute,
   ServicesCriticalIllnessRoute: ServicesCriticalIllnessRoute,
   ServicesEstatePlanningRoute: ServicesEstatePlanningRoute,
   ServicesFinancialProtectionRoute: ServicesFinancialProtectionRoute,
