@@ -21,25 +21,28 @@ export const Route = createFileRoute("/services/business-insurance-manual")({
 function BusinessInsuranceManualPage() {
   return (
     <>
-      {/* Header Breadcrumb */}
-      <section className="border-b border-line bg-paper-2 py-4">
-        <div className="mx-auto max-w-7xl px-6">
-          <p className="text-sm text-ink/60">Business Insurance Manual | Summary documents | 10:5</p>
-        </div>
-      </section>
-
       {/* Hero Section */}
-      <section className="border-b border-line bg-ink py-16 text-paper">
-        <div className="mx-auto max-w-7xl px-6">
+      <section className="relative isolate overflow-hidden bg-gradient-to-br from-ink via-charcoal to-ink py-16 sm:py-20 md:py-24 lg:py-32 text-paper">
+        <div className="absolute inset-0 -z-10">
+          <img 
+            src="/img/hero-business-risk.jpg" 
+            alt="" 
+            className="h-full w-full object-cover opacity-35"
+          />
+          <div className="absolute inset-0 bg-gradient-to-br from-ink/80 via-charcoal/70 to-ink/80"></div>
+          <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_50%,rgba(197,167,96,0.08),transparent_70%)]"></div>
+        </div>
+        
+        <div className="relative mx-auto max-w-7xl px-4 sm:px-6">
           <Link to="/services" className="eyebrow inline-flex items-center gap-2 text-brass-light hover:text-brass transition-colors">
             <ArrowLeft className="h-3.5 w-3.5" />
             All Services
           </Link>
-          <h1 className="mt-5 text-4xl font-bold md:text-5xl">Estate duty implications</h1>
-          <p className="mt-4 max-w-3xl text-lg text-paper/75">
+          <h1 className="mt-4 sm:mt-5 text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold">Estate duty implications</h1>
+          <p className="mt-4 max-w-3xl text-base sm:text-lg text-paper/75">
             A comparison of the estate duty implications and cover-amount calculations across six types of business insurance arrangements (South African context: estate duty, SARS, DWT).
           </p>
-          <div className="mt-6 flex gap-4">
+          <div className="mt-6 flex flex-wrap gap-4">
             <Link
               to="/services/business-assurance-tax-manual"
               className="inline-flex items-center gap-2 rounded border border-green-400 bg-green-400 px-4 py-2 text-sm text-ink transition-all hover:bg-green-500"
