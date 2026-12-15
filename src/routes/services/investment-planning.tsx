@@ -22,7 +22,7 @@ function InvestmentPlanningPage() {
   return (
     <>
       {/* Hero Section */}
-      <section className="relative isolate overflow-hidden bg-gradient-to-br from-ink via-charcoal to-ink py-24 text-paper md:py-32">
+      <section className="relative isolate overflow-hidden bg-gradient-to-br from-ink via-charcoal to-ink py-16 sm:py-20 md:py-24 lg:py-32 text-paper">
         <div className="absolute inset-0 -z-10">
           <img 
             src="/img/retirement-bg.jpg" 
@@ -33,17 +33,14 @@ function InvestmentPlanningPage() {
           <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_50%,rgba(197,167,96,0.08),transparent_70%)]"></div>
         </div>
         
-        <div className="mx-auto max-w-6xl px-6">
+        <div className="mx-auto max-w-6xl px-4 sm:px-6">
           <Link to="/services" className="eyebrow inline-flex items-center gap-2 text-brass-light hover:text-brass transition-colors">
             <ArrowLeft className="h-3.5 w-3.5" />
             All Services
           </Link>
-          <h1 className="mt-5 max-w-4xl text-5xl font-bold leading-tight md:text-6xl lg:text-7xl">
+          <h1 className="mt-4 sm:mt-5 max-w-4xl text-3xl sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-bold leading-tight">
             Investment Planning
           </h1>
-          <p className="mt-6 max-w-2xl text-xl text-paper/90">
-            Tax-efficient investment structures and inflation-beating strategies for building long-term wealth.
-          </p>
         </div>
       </section>
 

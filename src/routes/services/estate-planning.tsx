@@ -215,11 +215,8 @@ function EstatePlanningPage() {
           <h1 
             className={`mt-4 sm:mt-5 max-w-4xl text-3xl sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-bold leading-tight transition-all duration-1000 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4'}`}
           >
-            Preserving what you've built
+            Estate Planning
           </h1>
-          <p className="mt-4 sm:mt-6 max-w-2xl text-base sm:text-lg md:text-xl text-paper/90">
-            A conversation about estate planning and protecting your family's wealth
-          </p>
         </div>
       </section>
 

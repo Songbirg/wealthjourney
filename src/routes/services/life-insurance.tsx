@@ -254,7 +254,7 @@ function LifeInsurancePage() {
   return (
     <>
       {/* Hero Section */}
-      <section className="relative isolate overflow-hidden bg-gradient-to-br from-ink via-charcoal to-ink py-24 text-paper md:py-32">
+      <section className="relative isolate overflow-hidden bg-gradient-to-br from-ink via-charcoal to-ink py-16 sm:py-20 md:py-24 lg:py-32 text-paper">
         <div className="absolute inset-0 -z-10">
           <img 
             src="/img/hero-life-insurance.jpg" 
@@ -265,29 +265,18 @@ function LifeInsurancePage() {
           <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_50%,rgba(197,167,96,0.08),transparent_70%)]"></div>
         </div>
         
-        <div className="mx-auto max-w-6xl px-6">
+        <div className="mx-auto max-w-6xl px-4 sm:px-6">
           <Link to="/services" className="eyebrow inline-flex items-center gap-2 text-brass-light hover:text-brass transition-colors">
             <ArrowLeft className="h-3.5 w-3.5" />
             All Services
           </Link>
           <h1 
-            className={`mt-5 max-w-4xl text-5xl font-bold leading-tight transition-all duration-1000 md:text-6xl lg:text-7xl ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4'}`}
+            className={`mt-4 sm:mt-5 max-w-4xl text-3xl sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-bold leading-tight transition-all duration-1000 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4'}`}
           >
             Life Insurance
           </h1>
-          <p className="mt-6 max-w-2xl text-xl text-paper/90">
-            Protecting your family's financial future with comprehensive life, disability, and critical illness cover
-          </p>
-          <div className="mt-8 flex flex-wrap gap-4 text-sm text-paper/90">
-            <div className="flex items-center gap-2 rounded-full bg-paper/10 px-4 py-2 backdrop-blur-sm transition-all hover:bg-paper/20">
-              <Heart className="h-5 w-5 text-brass" />
-              <span>Life Cover</span>
-            </div>
-            <div className="flex items-center gap-2 rounded-full bg-paper/10 px-4 py-2 backdrop-blur-sm transition-all hover:bg-paper/20">
-              <Shield className="h-5 w-5 text-brass" />
-              <span>Disability</span>
-            </div>
-            <div className="flex items-center gap-2 rounded-full bg-paper/10 px-4 py-2 backdrop-blur-sm transition-all hover:bg-paper/20">
+        </div>
+      </section>
               <Heart className="h-5 w-5 text-brass" />
               <span>Critical Illness</span>
             </div>

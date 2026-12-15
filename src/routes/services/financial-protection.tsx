@@ -51,15 +51,8 @@ function PersonalFinancialPlanningPage() {
 
   return (
     <>
-      {/* Small label at top */}
-      <section className="border-b border-line bg-paper-2 py-2">
-        <div className="mx-auto max-w-7xl px-6">
-          <p className="text-xs text-ink/50">More information to put on website tabs,</p>
-        </div>
-      </section>
-
       {/* Hero/Opening Banner */}
-      <section className="relative isolate overflow-hidden bg-gradient-to-br from-ink via-charcoal to-ink py-20 text-paper">
+      <section className="relative isolate overflow-hidden bg-gradient-to-br from-ink via-charcoal to-ink py-16 sm:py-20 md:py-24 lg:py-32 text-paper">
         <div className="absolute inset-0 -z-10">
           <img 
             src="/img/hero-financial-protection.jpg" 
@@ -70,18 +63,15 @@ function PersonalFinancialPlanningPage() {
           <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_50%,rgba(197,167,96,0.08),transparent_70%)]"></div>
         </div>
         
-        <div className="mx-auto max-w-6xl px-6">
+        <div className="mx-auto max-w-6xl px-4 sm:px-6">
           <Link to="/services" className="eyebrow inline-flex items-center gap-2 text-brass-light hover:text-brass transition-colors">
             <ArrowLeft className="h-3.5 w-3.5" />
             All Services
           </Link>
-          <div className="mt-6 inline-block rounded-full border border-brass/30 bg-brass/10 px-4 py-1.5 text-xs font-semibold uppercase tracking-widest text-brass backdrop-blur-sm">
-            Opening statement,
-          </div>
           <h1 
-            className={`mt-5 max-w-4xl text-4xl font-bold leading-tight transition-all duration-1000 md:text-5xl lg:text-6xl ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4'}`}
+            className={`mt-4 sm:mt-5 max-w-4xl text-3xl sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-bold leading-tight transition-all duration-1000 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4'}`}
           >
-            Most people work hard to build a good life for themselves and family, but very few have a plan for what happens if something interrupts that.
+            Personal Financial Planning
           </h1>
         </div>
       </section>
