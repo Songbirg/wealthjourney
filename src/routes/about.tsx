@@ -47,7 +47,7 @@ function AboutPage() {
               Wealth Journey Solutions (Pty) Ltd (WJS) is a South African financial planning and intermediary firm. Founded in 2019 by financial planner and broker Donald Dama, we are based in the Johannesburg area, Gauteng.
             </p>
             <p className="mb-4">
-              We provide independent, client-focused financial planning without the pressure of corporate sales targets standing between us and our clients' best interests. We are contracted to Momentum, Discovery, Liberty, Old Mutual, Capital Legacy, Allen Grey, Santam, and 1Life—giving us the flexibility to recommend what's truly best for your circumstances.
+              We provide independent, client-focused financial planning without the pressure of corporate sales targets standing between us and our clients' best interests. We are contracted to Momentum, Discovery, Liberty, Old Mutual, Capital Legacy, Allan Gray, Santam, and 1Life—giving us the flexibility to recommend what's truly best for your circumstances.
             </p>
           </div>
         </section>

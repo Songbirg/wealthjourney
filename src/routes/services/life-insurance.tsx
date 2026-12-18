@@ -636,7 +636,7 @@ function LifeInsurancePage() {
         </div>
       </section>
 
-      {/* DYNAMIC SCROLL ANIMATIONS */}
+      <style>{`   {/* DYNAMIC SCROLL ANIMATIONS */}
       <style>{`
         .scroll-animate {
           opacity: 0;
