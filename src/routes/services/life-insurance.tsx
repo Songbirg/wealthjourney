@@ -277,12 +277,6 @@ function LifeInsurancePage() {
           </h1>
         </div>
       </section>
-              <Heart className="h-5 w-5 text-brass" />
-              <span>Critical Illness</span>
-            </div>
-          </div>
-        </div>
-      </section>
 
       {/* Introduction */}
       <section className="relative border-b border-line py-16 overflow-hidden">
@@ -636,7 +630,6 @@ function LifeInsurancePage() {
         </div>
       </section>
 
-      <style>{`   {/* DYNAMIC SCROLL ANIMATIONS */}
       <style>{`
         .scroll-animate {
           opacity: 0;
