@@ -84,7 +84,7 @@ export function SiteFooter() {
           <div className="mt-6">
             <h4 className="eyebrow mb-2">Contracted Providers</h4>
             <p className="text-xs leading-relaxed">
-              Momentum, Discovery, Liberty, Old Mutual, Capital Legacy, Allen Grey, Santam, 1Life
+              Momentum, Discovery, Liberty, Old Mutual, Capital Legacy, Allan Gray, Santam, 1Life
             </p>
           </div>
         </div>
