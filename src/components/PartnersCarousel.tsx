@@ -10,6 +10,7 @@ const PARTNER_LOGOS = [
   { id: 7, src: "/partners/Make_logo_high_quality_b481950a.jpg", alt: "Partner Logo 7" },
   { id: 8, src: "/partners/Make_logo_high_quality_c02478f0.jpg", alt: "Partner Logo 8" },
   { id: 9, src: "/partners/apex.jpg", alt: "Apex" },
+  { id: 10, src: "/partners/Make_logo_high_quality_dc6c912b_2K.jpg", alt: "Partner Logo 10" },
 ];
 
 export function PartnersCarousel() {
