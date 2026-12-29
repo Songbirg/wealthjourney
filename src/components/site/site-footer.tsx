@@ -1,5 +1,5 @@
 import { Link } from "@tanstack/react-router";
-import { Mail, MapPin, Phone } from "lucide-react";
+import { Mail, MapPin, Phone, MessageCircle } from "lucide-react";
 import { CONTACT, PRACTICE_AREAS } from "@/lib/site";
 
 export function SiteFooter() {
@@ -71,6 +71,12 @@ export function SiteFooter() {
               <Phone className="mt-0.5 h-4 w-4 shrink-0 text-brass" />
               <a href={CONTACT.phoneHref} className="hover:text-brass-light">
                 {CONTACT.phone}
+              </a>
+            </li>
+            <li className="flex gap-3">
+              <MessageCircle className="mt-0.5 h-4 w-4 shrink-0 text-brass" />
+              <a href={CONTACT.whatsappHref} target="_blank" rel="noopener noreferrer" className="hover:text-brass-light">
+                WhatsApp: {CONTACT.whatsapp}
               </a>
             </li>
             <li className="flex gap-3">

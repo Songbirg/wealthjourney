@@ -20,6 +20,8 @@ export const CONTACT = {
   phoneHref: 'tel:+27114660126',
   mobile: '+27 82 955 1867',
   mobileHref: 'tel:+27829551867',
+  whatsapp: '064 502 3952',
+  whatsappHref: 'https://wa.me/27645023952',
   email: 'info@wealthjourney.co.za',
   emailDonald: 'donald@wealthjourney.co.za',
   facebook: '',
