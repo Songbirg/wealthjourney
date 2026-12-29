@@ -9,9 +9,7 @@ const PARTNER_LOGOS = [
   { id: 6, src: "/partners/Make_logo_high_quality_b42cb79a.jpg", alt: "Partner Logo 6" },
   { id: 7, src: "/partners/Make_logo_high_quality_b481950a.jpg", alt: "Partner Logo 7" },
   { id: 8, src: "/partners/Make_logo_high_quality_c02478f0.jpg", alt: "Partner Logo 8" },
-  { id: 9, src: "/partners/Make_logo_high_quality_dc6c912b_2K.jpg", alt: "Partner Logo 9" },
-  { id: 10, src: "/partners/Make_logo_high_quality_3df57700_2K.jpg", alt: "Partner Logo 10" },
-  { id: 11, src: "/partners/Make_logo_high_quality_81ce6e80_2K.jpg", alt: "Partner Logo 11" },
+  { id: 9, src: "/partners/Make_logo_high_quality_81ce6e80_2K.jpg", alt: "Partner Logo 9" },
 ];
 
 export function PartnersCarousel() {
